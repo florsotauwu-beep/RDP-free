@@ -5,7 +5,7 @@ on:
 jobs:
   deployment:
     runs-on: windows-latest
-    timeout-minutes: 180 # Dikunci ke 3 Jam agar akun lebih awet
+    timeout-minutes: 360 # Dikunci ke 3 Jam agar akun lebih awet
 
     steps:
       - name: 1. System Preparation
@@ -61,7 +61,7 @@ jobs:
           Write-Host " IP ADDRESS : $env:SAKU_IP"
           Write-Host " USERNAME   : $env:SAKU_USER"
           Write-Host " PASSWORD   : $env:SAKU_PASS"
-          Write-Host " DURASI     : 3 JAM (STEALTH)"
+          Write-Host " DURASI     : 6 JAM (STEALTH)"
           Write-Host "==============================================="
           Write-Host " Website: sakutopup.gamesquad.id"
           Write-Host "==============================================="
